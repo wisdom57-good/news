@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>김성덕이 읽어주는 뉴스</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="hero">
+        <div class="glass-container">
+          <h1 class="main-title">김성덕이 읽어주는 뉴스</h1>
+          <p class="subtitle">깊이 있는 시선, 날카로운 분석</p>
+        </div>
+      </header>
+      
+      <main>
+        <section class="search-section">
+          <h2 class="search-title">신문사설 검색하기</h2>
+          <div class="search-container glass-panel">
+            <div class="search-controls">
+              <select id="search-filter" class="search-select">
+                <option value="all">전체 검색</option>
+                <option value="author">작성자 (Author)</option>
+                <option value="background">배경 (Background)</option>
+                <option value="evidence">근거 (Evidence)</option>
+                <option value="fact">팩트 (Fact)</option>
+                <option value="argument">주장 (Argument)</option>
+              </select>
+              <div class="input-wrapper">
+                <input type="text" id="search-input" placeholder="검색어를 입력하세요..." />
+                <button id="search-btn" class="search-button">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="results-section" class="results-grid">
+          <!-- Results will be injected here -->
+          <div class="empty-state">
+            <p>검색어를 입력하여 사설을 찾아보세요.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>&copy; 2024 김성덕이 읽어주는 뉴스. All rights reserved.</p>
+      </footer>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
